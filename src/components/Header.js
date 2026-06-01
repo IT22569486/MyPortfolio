@@ -81,8 +81,6 @@ const Header = () => {
       </Nav>
       <SocialLinks>
         <SocialLink href="https://linkedin.com" target="_blank" rel="noopener noreferrer"><FaLinkedin /></SocialLink>
-        <SocialLink href="https://www.behance.net" target="_blank" rel="noopener noreferrer"><FaBehanceSquare /></SocialLink>
-        <SocialLink href="https://twitter.com" target="_blank" rel="noopener noreferrer"><FaTwitterSquare /></SocialLink>
       </SocialLinks>
     </HeaderContainer>
   );
