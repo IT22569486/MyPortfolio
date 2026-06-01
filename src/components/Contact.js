@@ -59,7 +59,7 @@ const ContactLink = styled.a`
 
 const Contact = () => {
   return (
-    <ContactSection>
+    <ContactSection id="get-in-touch">
       <h2>Get In Touch</h2>
       <ContactInfo>
         <ContactItem>Email: <ContactLink href="mailto:jayaisurusamarakoon7@gmail.com">jayaisurusamarakoon7@gmail.com</ContactLink></ContactItem>

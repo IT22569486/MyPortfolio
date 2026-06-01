@@ -137,7 +137,7 @@ const Projects = () => {
   ];
 
   return (
-    <ProjectsSection>
+    <ProjectsSection id="recent-work">
       <h2>Projects</h2>
       <ProjectsGrid>
         {projects.map(project => (

@@ -75,8 +75,6 @@ const Header = () => {
       <Nav>
         <ul>
           <li><NavLink href="#home">Home</NavLink></li>
-          <li><NavLink href="#case-studies">Case Studies</NavLink></li>
-          <li><NavLink href="#testimonials">Testimonials</NavLink></li>
           <li><NavLink href="#recent-work">Recent work</NavLink></li>
           <li><NavLink href="#get-in-touch">Get In Touch</NavLink></li>
         </ul>

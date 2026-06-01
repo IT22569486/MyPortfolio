@@ -83,7 +83,7 @@ const HeroImage = styled.div`
 
 const Hero = () => {
   return (
-    <HeroContainer>
+    <HeroContainer id="home">
       <HeroText>
         <h1>JAYAISURU SAMARAKOON</h1>
         <p>I am a motivated and detail-oriented Software Engineering undergraduate with strong experience in full stack development, deep learning, and data driven system design. I have hands on experience in building real-time, scalable applications using the MERN stack, along with practical exposure to machine learning based predictive systems through my undergraduate research project. I have gained industry experience at IFS R&D International, I am eager to apply my technical, analytical, and problem-solving skills as an Associate/Intern Software Engineer.</p>

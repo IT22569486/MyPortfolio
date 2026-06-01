@@ -10,6 +10,10 @@ import Education from './components/Education';
 import Contact from './components/Contact';
 
 const GlobalStyle = createGlobalStyle`
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     margin: 0;
     font-family: 'Poppins', sans-serif;
