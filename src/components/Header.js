@@ -15,8 +15,6 @@ const Header = () => {
       </nav>
       <div className="social-links">
         <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">in</a>
-        <a href="https://behance.net" target="_blank" rel="noopener noreferrer">Bē</a>
-        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">t</a>
       </div>
     </header>
   );
